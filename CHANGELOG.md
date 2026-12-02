@@ -1,10 +1,10 @@
 ## Release Notes ##
 
-- 2.6.0 *Unreleased*
+- 2.6.0 *2 December 2026*
     - Generate an extracted text file that contains (as best as can be determined) proper paragraphs.
     - Fix a CLI argument processing bug preventing certain flags from being registered.
     - Migrate codebase to my new CLI tool development format.
-    - Update to Clicore 0.8.0 (tracks `develop`).
+    - Update to Clicore 0.9.1 (tracks `develop`).
 - 2.5.1 *13 May 2026*
     - Suppress irritating PDFKit `stderr` output during text extraction.
     - Adopt `clicore` emoji output.

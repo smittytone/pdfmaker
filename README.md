@@ -39,7 +39,7 @@ The compression option will compress images before adding them to the PDF. This 
 
 #### Metadata ####
 
-From 2.5.0, you can add metadata — title, subject and/or author — to generated PDFs by including them at the command line:
+You can add metadata — title, subject and/or author — to generated PDFs by including them at the command line:
 
 ```
 pdfmaker --source ~/Documents/'Project X'/Images --destination ~/Documents/PDFs/'Project X.pdf' --title 'My Photos' --author 'A Photographer' --subject Photography
